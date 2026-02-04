@@ -18,4 +18,4 @@ I am currently pursuing a degree in **AIML**. I love turning logic into code and
 ---
 
 ### 📫 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](###)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nandha-kumar-0690a0382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
